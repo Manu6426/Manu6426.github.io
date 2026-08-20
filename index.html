@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0f17">
+<title>Manoj Kumar | Software Engineer</title>
+<meta name="description" content="Manoj Kumar — Software Engineer focused on Java, Spring Boot, APIs, distributed systems and cloud engineering.">
+<style>
+:root{
+  --bg:#080b11;--panel:#0e1420;--panel2:#121a28;--text:#f5f7fb;--muted:#99a5b5;
+  --line:rgba(255,255,255,.09);--accent:#74f0c4;--accent2:#71a7ff;--max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:
+radial-gradient(circle at 15% 10%,rgba(113,167,255,.10),transparent 28%),
+radial-gradient(circle at 85% 20%,rgba(116,240,196,.08),transparent 25%),
+var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(18px);background:rgba(8,11,17,.72);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:700 15px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+.links a{text-decoration:none}
+.hero{min-height:88vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:44px;padding:70px 0}
+.kicker{font:600 13px ui-monospace,monospace;color:var(--accent);letter-spacing:.14em;margin-bottom:18px}
+h1{font-size:clamp(56px,9vw,112px);line-height:.88;letter-spacing:-.065em;margin:0 0 24px}
+.hero h2{font-size:clamp(24px,3vw,42px);line-height:1.08;max-width:760px;margin:0 0 22px;font-weight:600;color:#cbd3df}
+.hero p{font-size:18px;line-height:1.7;color:var(--muted);max-width:700px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border-radius:10px;border:1px solid var(--line);text-decoration:none;font-weight:650;font-size:14px;background:rgba(255,255,255,.025)}
+.btn.primary{background:var(--text);color:#091017;border-color:var(--text)}
+.terminal{border:1px solid var(--line);background:linear-gradient(180deg,rgba(18,26,40,.92),rgba(10,15,24,.92));border-radius:18px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+.termbar{height:46px;display:flex;align-items:center;gap:7px;padding:0 15px;border-bottom:1px solid var(--line)}
+.dot{width:10px;height:10px;border-radius:50%;background:#677386}
+.termcontent{padding:24px;font:14px/1.75 ui-monospace,SFMono-Regular,Menlo,monospace;color:#c3ccda;min-height:330px}
+.prompt{color:var(--accent)} .cmd{color:#fff}.dim{color:#718096}.blue{color:var(--accent2)}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.section-head{display:grid;grid-template-columns:.45fr 1fr;gap:40px;margin-bottom:44px}
+.eyebrow{font:600 12px ui-monospace,monospace;color:var(--accent);letter-spacing:.13em}
+.section-head h2{font-size:clamp(32px,5vw,58px);line-height:1.02;letter-spacing:-.04em;margin:0}
+.section-head p{color:var(--muted);line-height:1.7}
+.stack-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stack-card,.project{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:16px;padding:22px}
+.stack-card h3{margin:0 0 14px;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:12px ui-monospace,monospace;padding:7px 9px;border:1px solid var(--line);border-radius:8px;color:#b5c0cf}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.project{position:relative;min-height:360px;display:flex;flex-direction:column}
+.num{font:12px ui-monospace,monospace;color:var(--muted)}
+.project h3{font-size:30px;margin:50px 0 12px;letter-spacing:-.03em}
+.project p{color:var(--muted);line-height:1.65}
+.tech{font:12px/1.7 ui-monospace,monospace;color:#aab6c5;margin-top:auto;padding-top:24px}
+.project a{text-decoration:none;margin-top:18px;font-size:14px;font-weight:700}
+.arch{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:center}
+.node{border:1px solid var(--line);background:var(--panel);padding:18px;border-radius:13px;text-align:center;font:13px ui-monospace,monospace}
+.arrow{text-align:center;color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.about p{color:var(--muted);font-size:18px;line-height:1.75}
+.contact{padding:100px 0 120px}
+.contact h2{font-size:clamp(44px,7vw,86px);letter-spacing:-.055em;line-height:.95;margin:0 0 28px;max-width:850px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+@media(max-width:900px){
+.hero{grid-template-columns:1fr;padding:70px 0}.terminal{display:none}
+.section-head,.about{grid-template-columns:1fr}.stack-grid{grid-template-columns:1fr 1fr}
+.projects{grid-template-columns:1fr}.arch{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}
+.links a:not(:last-child){display:none}
+}
+@media(max-width:560px){.stack-grid{grid-template-columns:1fr}h1{font-size:58px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap nav">
+    <div class="brand"><span>MK</span> / SOFTWARE ENGINEER</div>
+    <div class="links">
+      <a href="#about">About</a><a href="#stack">Stack</a><a href="#projects">Projects</a>
+      <a href="https://github.com/Manu6426" target="_blank">GitHub ↗</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+<section class="hero" style="border-top:none">
+  <div>
+    <div class="kicker">JAVA · BACKEND · DISTRIBUTED SYSTEMS</div>
+    <h1>Manoj<br>Kumar.</h1>
+    <h2>I build reliable backend systems, APIs and cloud-ready software.</h2>
+    <p>Software Engineer focused on Java, Spring Boot, microservices, REST APIs, event-driven systems, databases and production-oriented engineering.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">Explore my work →</a>
+      <a class="btn" href="https://github.com/Manu6426" target="_blank">GitHub</a>
+      <a class="btn" href="mailto:manoj.dusa01@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="terminal">
+    <div class="termbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+    <div class="termcontent">
+      <div><span class="prompt">manoj@dev</span>:<span class="blue">~</span>$ <span class="cmd">whoami</span></div>
+      <div>Manoj Kumar — Software Engineer</div><br>
+      <div><span class="prompt">manoj@dev</span>:<span class="blue">~</span>$ <span class="cmd">cat stack.txt</span></div>
+      <div>Java 17 / Spring Boot / REST APIs</div>
+      <div>Kafka / PostgreSQL / Redis</div>
+      <div>Docker / Kubernetes / AWS</div><br>
+      <div><span class="prompt">manoj@dev</span>:<span class="blue">~</span>$ <span class="cmd">status</span></div>
+      <div class="dim">building systems that survive production.</div>
+      <div><span class="prompt">✓</span> APIs designed</div>
+      <div><span class="prompt">✓</span> services integrated</div>
+      <div><span class="prompt">✓</span> failures considered</div>
+      <div><span class="prompt">✓</span> software shipped</div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-head"><div class="eyebrow">01 / ABOUT</div><div><h2>Engineering beyond CRUD.</h2></div></div>
+  <div class="about">
+    <p>I work on backend and full-stack systems where reliability, API design, data integrity and maintainability matter. My main engineering stack is Java and Spring Boot, supported by messaging, SQL/NoSQL databases, containers and cloud services.</p>
+    <p>I am most interested in systems that involve real business workflows: payments, integration, event processing, authentication, distributed services and production support.</p>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="section-head"><div class="eyebrow">02 / STACK</div><div><h2>Tools I use to build systems.</h2></div></div>
+  <div class="stack-grid">
+    <div class="stack-card"><h3>Backend</h3><div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">REST</span><span class="chip">Microservices</span><span class="chip">JPA</span></div></div>
+    <div class="stack-card"><h3>Data & Messaging</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">Kafka</span></div></div>
+    <div class="stack-card"><h3>Cloud & DevOps</h3><div class="chips"><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Jenkins</span><span class="chip">Git</span></div></div>
+    <div class="stack-card"><h3>Security & Quality</h3><div class="chips"><span class="chip">OAuth2</span><span class="chip">JWT</span><span class="chip">JUnit</span><span class="chip">Mockito</span><span class="chip">OpenAPI</span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><div class="eyebrow">03 / ARCHITECTURE</div><div><h2>How I think about backend systems.</h2></div></div>
+  <div class="arch">
+    <div class="node">Client / UI</div><div class="arrow">→</div>
+    <div class="node">API Gateway</div><div class="arrow">→</div>
+    <div class="node">Spring Services</div>
+  </div>
+  <div class="arch" style="margin-top:12px">
+    <div class="node">Authentication</div><div class="arrow">↔</div>
+    <div class="node">Kafka / Events</div><div class="arrow">↔</div>
+    <div class="node">PostgreSQL / Redis</div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-head"><div class="eyebrow">04 / PROJECTS</div><div><h2>Systems, not tutorial demos.</h2><p>Selected projects focused on banking, distributed processing and API security.</p></div></div>
+  <div class="projects">
+    <article class="project">
+      <span class="num">PROJECT / 01</span>
+      <h3>FinFlow</h3>
+      <p>Digital banking and payments platform designed around secure account operations, money transfers, transaction integrity and clean API contracts.</p>
+      <div class="tech">JAVA 17 · SPRING BOOT · POSTGRESQL · JPA · OPENAPI · DOCKER</div>
+      <a href="https://github.com/Manu6426/manoj-repo" target="_blank">View repository →</a>
+    </article>
+    <article class="project">
+      <span class="num">PROJECT / 02</span>
+      <h3>EventFlow</h3>
+      <p>Event-driven processing system exploring Kafka producer/consumer design, asynchronous workflows, retries and partitioned event streams.</p>
+      <div class="tech">JAVA 17 · SPRING BOOT · KAFKA · DOCKER · DISTRIBUTED SYSTEMS</div>
+      <a href="https://github.com/Manu6426" target="_blank">GitHub →</a>
+    </article>
+    <article class="project">
+      <span class="num">PROJECT / 03</span>
+      <h3>SecureAPI</h3>
+      <p>API security project built around OAuth2, JWT authentication, role-based authorization and protected service boundaries.</p>
+      <div class="tech">SPRING SECURITY · OAUTH2 · JWT · RBAC · REST APIs</div>
+      <a href="https://github.com/Manu6426" target="_blank">GitHub →</a>
+    </article>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="eyebrow">05 / CONTACT</div>
+  <h2>Building something that needs a strong backend?</h2>
+  <div class="actions">
+    <a class="btn primary" href="mailto:manoj.dusa01@gmail.com">manoj.dusa01@gmail.com</a>
+    <a class="btn" href="https://github.com/Manu6426" target="_blank">GitHub ↗</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Manoj Kumar · Software Engineer</div></footer>
+</body>
+</html>
